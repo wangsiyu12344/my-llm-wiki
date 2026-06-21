@@ -50,3 +50,4 @@ The value of building your own framework lies in: deep understanding of how Agen
 
 - [[agent-paradigms]] — Agent paradigms supported by HelloAgents
 - [[agent-llm-abstraction]] — Multi-provider LLM abstraction layer design
+- [[en/concepts/sandbox-development]] — Agent sandbox development environment

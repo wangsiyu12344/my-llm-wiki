@@ -46,3 +46,4 @@ hermes -p <profile> config set terminal.cwd /home/ubuntu/projects/<project>
 ## Related
 
 - [[ja/frameworks/hello-agents-framework]] — エージェントフレームワークの設計思想
+- [[ja/frameworks/agent-paradigms]] — 5つのエージェントパラダイム

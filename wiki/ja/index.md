@@ -7,21 +7,15 @@ hide:
 
 <div class="grid cards" markdown>
 
--   ### :octicons-rocket-24: AI 開発
-
-    ---
-
-    サンドボックス開発と AI 支援プログラミング
-
-    [:octicons-arrow-right-24: 閲覧](ai-development/sandbox-development.md)
-
 -   ### :octicons-light-bulb-24: コンセプト
 
     ---
 
     LLM 基礎：Transformer、Tokenization、Attention
+    エージェントサンドボックス開発：隔離環境、ディレクトリマウント、ベストプラクティス
 
-    [:octicons-arrow-right-24: 閲覧](concepts/llm-fundamentals.md)
+    [:octicons-arrow-right-24: LLM 基礎知識](concepts/llm-fundamentals.md)
+    [:octicons-arrow-right-24: Agent サンドボックス](concepts/sandbox-development.md)
 
 -   ### :octicons-cpu-24: フレームワーク
 

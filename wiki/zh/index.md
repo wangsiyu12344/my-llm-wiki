@@ -7,21 +7,15 @@ hide:
 
 <div class="grid cards" markdown>
 
--   ### :octicons-rocket-24: AI 开发
-
-    ---
-
-    沙盒开发环境与 AI 辅助编程实践
-
-    [:octicons-arrow-right-24: 浏览](ai-development/sandbox-development.md)
-
 -   ### :octicons-light-bulb-24: 概念
 
     ---
 
     LLM 基础概念：Transformer、Tokenization、Attention
+    Agent 沙盒开发：隔离环境、挂载目录、最佳实践
 
-    [:octicons-arrow-right-24: 浏览](concepts/llm-fundamentals.md)
+    [:octicons-arrow-right-24: LLM 基础知识](concepts/llm-fundamentals.md)
+    [:octicons-arrow-right-24: Agent 沙盒开发](concepts/sandbox-development.md)
 
 -   ### :octicons-cpu-24: 框架
 

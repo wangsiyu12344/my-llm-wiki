@@ -63,3 +63,4 @@ Both connect through the standard OpenAI interface, requiring no special handlin
 
 - [[hello-agents-framework]] — HelloAgents framework overview
 - [[agent-paradigms]] — Five Agent paradigms using this LLM layer
+- [[en/concepts/llm-fundamentals]] — LLM fundamentals (tokens, Transformer, context windows)

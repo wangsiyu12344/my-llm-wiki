@@ -56,3 +56,21 @@
 - **Updated**: *none (first ingest)*
 - **Conflict**: *none (empty wiki)*
 - **Key takeaway**: HelloAgents uses "Everything is a Tool" as its core philosophy, unifying Memory/RAG/MCP abstractions, supporting multi-provider LLMs via inheritance + auto-detection, and progressively implementing five agent paradigms.
+
+---
+
+## [2026-06-22] lint | 9 issues found, 1 directory merged
+
+- **Lint issues found**:
+  - 🟠 2 translation drift: en/ja sandbox-development missing the agent-paradigms outbound link present in zh. Fixed.
+  - 🟠 6 orphan pages: llm-fundamentals and sandbox-development had zero inbound links across all 3 languages. Added backlinks from agent-llm-abstraction → llm-fundamentals and hello-agents-framework → sandbox-development.
+  - 🟡 1 directory merge: `ai-development/` (1 page) merged into `concepts/` (now 2 pages). Removed empty `ai-development/` directories.
+  - 🟡 Category drift: all pages use `category: concepts` regardless of subdirectory — informational.
+  - 🟢 Empty INDEX.md sections (tools, research, people, companies, notes) have no corresponding directories.
+  - 🟢 No tag taxonomy in AGENTS.md; single-source pages lack confidence fields.
+  - 🟢 No stale content detected (all pages updated 2026-06-08, only 14 days old).
+  - 🟢 Log rotation not needed (58 entries, well under 500).
+  - 🟢 MkDocs build: zero warnings after fixes.
+- **Merge action**: `wiki/{zh,en,ja}/ai-development/sandbox-development.md` → `wiki/{zh,en,ja}/concepts/sandbox-development.md`
+- **Files modified**: 15 files (6 wiki pages + INDEX.md + 3 language index.md + log.md; 3 file moves)
+- **MkDocs build**: ✅ clean, zero warnings

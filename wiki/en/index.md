@@ -7,21 +7,15 @@ hide:
 
 <div class="grid cards" markdown>
 
--   ### :octicons-rocket-24: AI Development
-
-    ---
-
-    Sandbox development and AI-assisted programming
-
-    [:octicons-arrow-right-24: Browse](ai-development/sandbox-development.md)
-
 -   ### :octicons-light-bulb-24: Concepts
 
     ---
 
     LLM fundamentals: Transformers, Tokenization, Attention
+    Agent sandbox development: isolated environments, directory mounting, best practices
 
-    [:octicons-arrow-right-24: Browse](concepts/llm-fundamentals.md)
+    [:octicons-arrow-right-24: LLM Fundamentals](concepts/llm-fundamentals.md)
+    [:octicons-arrow-right-24: Agent Sandbox](concepts/sandbox-development.md)
 
 -   ### :octicons-cpu-24: Frameworks
 

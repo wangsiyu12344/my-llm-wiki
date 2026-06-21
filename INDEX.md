@@ -1,14 +1,10 @@
 # LLM Wiki Index
 
-> Last updated: 2026-06-08 | Total pages: 15 (5 topics × 3 languages)
+> Last updated: 2026-06-22 | Total pages: 15 (5 topics × 3 languages)
 
 ---
 
 ## 中文 (zh)
-
-### ai-development
-
-- [[ai-development/sandbox-development]] — Agent 沙盒开发：隔离环境、挂载目录、两种持久化方案
 
 ### frameworks
 
@@ -19,6 +15,7 @@
 ### concepts
 
 - [[concepts/llm-fundamentals]] — LLM 基础知识：Transformer、Token、上下文窗口、三种模型类型
+- [[concepts/sandbox-development]] — Agent 沙盒开发：隔离环境、挂载目录、两种持久化方案
 
 ### tools
 
@@ -44,10 +41,6 @@
 
 ## English (en)
 
-### ai-development
-
-- [[ai-development/sandbox-development]] — Agent sandbox development: isolated environments, directory mounting, two persistence approaches
-
 ### frameworks
 
 - [[frameworks/hello-agents-framework]] — HelloAgents: a lightweight educational agent framework — design philosophy and architecture
@@ -57,6 +50,7 @@
 ### concepts
 
 - [[concepts/llm-fundamentals]] — LLM fundamentals: Transformer, tokens, context window, three model types
+- [[concepts/sandbox-development]] — Agent sandbox development: isolated environments, directory mounting, two persistence approaches
 
 ### tools
 
@@ -82,10 +76,6 @@
 
 ## 日本語 (ja)
 
-### ai-development
-
-- [[ai-development/sandbox-development]] — エージェントサンドボックス開発：隔離環境、ディレクトリマウント、2つの永続化手法
-
 ### frameworks
 
 - [[frameworks/hello-agents-framework]] — HelloAgents：軽量教育用エージェントフレームワーク — 設計思想とアーキテクチャ
@@ -95,6 +85,7 @@
 ### concepts
 
 - [[concepts/llm-fundamentals]] — LLM 基礎知識：Transformer、トークン、コンテキストウィンドウ、3つのモデルタイプ
+- [[concepts/sandbox-development]] — エージェントサンドボックス開発：隔離環境、ディレクトリマウント、2つの永続化手法
 
 ### tools
 

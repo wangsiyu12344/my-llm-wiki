@@ -50,3 +50,4 @@ hello_agents/
 
 - [[agent-paradigms]] — HelloAgents 支持的多种 Agent 范式
 - [[agent-llm-abstraction]] — 多提供商 LLM 抽象层设计
+- [[zh/concepts/sandbox-development]] — Agent 沙盒开发环境

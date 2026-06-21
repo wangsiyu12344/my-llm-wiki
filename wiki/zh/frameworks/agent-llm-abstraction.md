@@ -63,3 +63,4 @@ class MyLLM(HelloAgentsLLM):
 
 - [[hello-agents-framework]] — HelloAgents 框架总览
 - [[agent-paradigms]] — 使用此 LLM 层的五种 Agent 范式
+- [[zh/concepts/llm-fundamentals]] — LLM 基础知识（Token、Transformer、上下文窗口）

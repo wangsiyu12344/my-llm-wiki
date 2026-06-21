@@ -63,3 +63,4 @@ class MyLLM(HelloAgentsLLM):
 
 - [[hello-agents-framework]] — HelloAgents フレームワーク概要
 - [[agent-paradigms]] — この LLM 層を使用する5つのエージェントパラダイム
+- [[ja/concepts/llm-fundamentals]] — LLM 基礎知識（トークン、Transformer、コンテキストウィンドウ）
