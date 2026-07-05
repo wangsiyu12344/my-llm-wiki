@@ -192,6 +192,36 @@ Periodic health-check of the entire wiki:
 - Always include source attribution: where did this knowledge come from?
 - Technical terms and proper nouns stay in their original language/English.
 
+## Tag Taxonomy
+
+Every page must use tags only from this taxonomy. Add new tags here before using them.
+
+| Tag | Scope |
+|-----|-------|
+| `llm` | LLM fundamentals: architecture, tokens, context windows |
+| `transformer` | Transformer architecture specifics |
+| `tokenization` | Tokenization methods and concepts |
+| `context-window` | Context window limitations and implications |
+| `model-types` | Base/Chat/Reasoning model distinctions |
+| `sandbox` | Sandbox/container development environments |
+| `dev-ops` | Development operations and workflows |
+| `hermes` | Hermes Agent-specific topics |
+| `container` | Container technologies (Docker, etc.) |
+| `isolation` | Environment and dependency isolation |
+| `agent-framework` | Agent framework design and architecture |
+| `open-source` | Open-source projects and models |
+| `education` | Educational/tutorial content |
+| `tool-abstraction` | Tool abstraction patterns |
+| `agent-paradigms` | Agent design paradigms (ReAct, etc.) |
+| `react` | ReAct (Reasoning + Acting) pattern |
+| `reflection` | Reflection/self-improvement patterns |
+| `plan-and-solve` | Plan-then-execute patterns |
+| `function-calling` | Native function/tool calling |
+| `llm-abstraction` | LLM provider abstraction layers |
+| `multi-provider` | Multi-provider LLM support |
+| `local-models` | Local/self-hosted model inference |
+| `openai-compatible` | OpenAI API compatibility |
+
 ## Git
 
 - The entire wiki lives in a git repo at `~/llm-wiki/`.

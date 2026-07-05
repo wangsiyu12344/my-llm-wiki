@@ -56,3 +56,19 @@
 - **Updated**: *none (first ingest)*
 - **Conflict**: *none (empty wiki)*
 - **Key takeaway**: HelloAgents uses "Everything is a Tool" as its core philosophy, unifying Memory/RAG/MCP abstractions, supporting multi-provider LLMs via inheritance + auto-detection, and progressively implementing five agent paradigms.
+
+---
+
+## [2026-07-06] lint | 1 issue fixed, 0 directories merged
+
+- **Lint findings**:
+  - 🟡 Tag taxonomy added to AGENTS.md — 24 tags covering all existing page tags. This was flagged in the previous lint (2026-06-22) but not addressed.
+  - 🟡 Category drift persists: all pages use `category: concepts` regardless of subdirectory. No `frameworks` category exists in the AGENTS.md taxonomy. Informational — not blocking.
+  - 🟢 No broken wikilinks, no orphans, no translation drift, no contradictions.
+  - 🟢 No missing translations — all 5 topics present in zh/en/ja.
+  - 🟢 concepts/ directory (2 pages) below the 3-page threshold, but tags don't overlap with frameworks/. No merge needed.
+  - 🟢 Empty INDEX.md sections (tools, research, people, companies, notes) — no corresponding directories.
+  - 🟢 MkDocs build: ✅ clean, zero content warnings.
+  - 🟢 Log rotation not needed (58 entries).
+- **Files modified**: AGENTS.md (tag taxonomy added), log.md (this entry)
+- **MkDocs build**: ✅ clean, zero warnings
